@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Скачать мои файлы</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(135deg, #4c6ef5, #15aabf);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 600px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+    h1 {
+      color: #333;
+      margin-bottom: 20px;
+      font-size: 1.8rem;
+    }
+    ul {
+      list-style: none;
+      margin-top: 15px;
+    }
+    li {
+      margin: 10px 0;
+    }
+    a.download-link {
+      display: inline-block;
+      padding: 12px 20px;
+      background: #4c6ef5;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    a.download-link:hover {
+      background: #364fc7;
+    }
+    footer {
+      margin-top: 20px;
+      font-size: 0.8rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>📂 Мои файлы для скачивания</h1>
+    <ul>
+      <li><a class="download-link" href="file1.rar" download>Скачать File 1</a></li>
+      <li><a class="download-link" href="photo.jpg" download>Скачать JPG</a></li>
+      <li><a class="download-link" href="music.mp3" download>Скачать Музыку</a></li>
+    </ul>
+    <footer>© 2025 Мой сайт</footer>
+  </div>
+</body>
+</html>
